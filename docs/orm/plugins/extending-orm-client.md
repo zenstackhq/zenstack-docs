@@ -72,6 +72,10 @@ definePlugin({
 });
 ```
 
+:::warning
+`meta` is a reserved key and cannot be used as a top-level query argument.
+:::
+
 ## Adding fields to query results
 
 <AvailableSince version="v3.5.0" />
