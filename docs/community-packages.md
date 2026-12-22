@@ -9,7 +9,7 @@ ZenStack plugins built by our awesome community members :heart:.
 
 - [zenlev](https://mwillbanks.github.io/zenstack-zenlev/)
 
-    Bun-native database migration toolkit for ZenStack V3 and Kysely. Made by [@mwillbanks](https://github.com/mwillbanks).
+    A Bun-native database engineering toolkit for ZenStack V3. Includes dependency-aware namespaced TypeScript migrations, schema and query linting, type-safe mocks, isolated database testing, dynamic tables, and Agent Skills for AI-assisted development. Adopt each capability independently, with standalone Kysely support for migrations and linting. Made by [@mwillbanks](https://github.com/mwillbanks).
 
 - [zenstack-mcp](https://github.com/azzerty23/zenstack-mcp)
 
